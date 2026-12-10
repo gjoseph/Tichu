@@ -8,7 +8,7 @@ catalog:
   "@emotion/styled": 11.14.1
   "@eslint/eslintrc": 3.3.7
   "@eslint/js": 10.0.1
-  "@inquirer/prompts": ^8.5.2
+  "@inquirer/prompts": ^9.0.0
   "@mui/icons-material": 9.6.0
   "@mui/material": 9.6.0
   "@prettier/plugin-xml": 3.4.2
