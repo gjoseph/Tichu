@@ -160,8 +160,8 @@ catalogs:
       specifier: 5.1.2
       version: 5.1.2
     ws:
-      specifier: 8.23.3
-      version: 8.23.3
+      specifier: 8.23.4
+      version: 8.23.4
 
 importers:
 
@@ -219,7 +219,7 @@ importers:
     optionalDependencies:
       ws:
         specifier: 'catalog:'
-        version: 8.23.3
+        version: 8.23.4
 
   packages/tichu-term-client:
     dependencies:
@@ -252,7 +252,7 @@ importers:
         version: 2.9.1
       ws:
         specifier: 'catalog:'
-        version: 8.23.3
+        version: 8.23.4
     devDependencies:
       '@types/node':
         specifier: 'catalog:'
@@ -3875,8 +3875,8 @@ packages:
     resolution: {integrity: sha512-BN22B5eaMMI9UMtjrGd5g5eCYPpCPDUy0FJXbYsaT5zYxjFOckS53SQDE3pWkVoWpHXVb3BrYcEN4Twa55B5cA==}
     engines: {node: '>=0.10.0'}
 
-  ws@8.23.3:
-    resolution: {integrity: sha512-ezVYJPCegmCKBHT601xMRCmEkPIfkpOPwDjbAtrqG2JTYl5BlJgC5EUDoHRCq81oSMoqA0Tr0S4pns1xtL+PSg==}
+  ws@8.23.4:
+    resolution: {integrity: sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -7149,7 +7149,7 @@ snapshots:
       recast: 0.23.11
       semver: 7.8.2
       use-sync-external-store: 1.6.0(react@19.3.1)
-      ws: 8.23.3
+      ws: 8.23.4
     optionalDependencies:
       '@types/react': 19.3.4
       prettier: 3.10.3
@@ -7511,7 +7511,7 @@ snapshots:
 
   word-wrap@1.2.5: {}
 
-  ws@8.23.3: {}
+  ws@8.23.4: {}
 
   wsl-utils@0.1.0:
     dependencies:
